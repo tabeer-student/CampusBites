@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="cream">#FFF8F0</color>
+    <color name="dark_text">#333333</color>
+    <color name="orange">#FF9800</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">CampusBites</string>
+    <string name="back_home">Back to Home</string>
+    <string name="burger_name">Burger - Rs. 350</string>
+    <string name="cafe_info">Welcome to CampusBites!\n\nLocation: University Campus\n\nOpening Hours: 9 AM - 5 PM\n\nAvailable Food: Burger, Pizza, Biryani, Fries and more.\n\nContact: 0300-1234567\n\nThank you for visiting CampusBites!</string>
+    <string name="cafe_title">CampusBites Cafe</string>
+    <string name="call_cafe">Call Cafe</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="confirmation_message">Thank you for ordering from CampusBites!\n\nYour order has been received.\n\nPlease collect your food from the cafeteria.</string>
+    <string name="confirmation_title">Order Confirmed, %1$s!</string>
+    <string name="customer_hint">Enter your name</string>
+    <string name="default_customer">Customer</string>
+    <string name="enter_name_error">Please enter your name</string>
+    <string name="food_menu">Food Menu</string>
+    <string name="food_price_label">%1$s - Rs. 350</string>
+    <string name="grand_total_label">Grand Total: Rs. %1$.2f</string>
+    <string name="home_title">Welcome to CampusBites</string>
+    <string name="menu_title">CampusBites Food Menu</string>
+    <string name="minus">-</string>
+    <string name="my_orders">My Orders</string>
+    <string name="nav_home_title">Home</string>
+    <string name="nav_menu_title">Menu</string>
+    <string name="nav_orders_title">Orders</string>
+    <string name="notification_channel_name">CampusBites Orders</string>
+    <string name="notification_message">Your order has been confirmed!</string>
+    <string name="notification_title">CampusBites</string>
+    <string name="order_button">Go to My Order</string>
+    <string name="order_title">My Order - CampusBites</string>
+    <string name="phone_number">tel:03001234567</string>
+    <string name="plus">+</string>
+    <string name="quantity_label">Quantity: %1$d</string>
+    <string name="service_charge_label">Service Charges (5%%): Rs. %1$.2f</string>
+    <string name="share_cafe">Share Cafe Info</string>
+    <string name="share_cafe_message">Welcome to CampusBites Cafe!</string>
+    <string name="share_chooser">Share Cafe Info</string>
+    <string name="subtotal_label">Subtotal: Rs. %1$d</string>
+    <string name="total_summary">Subtotal: Rs. %1$d\nService Charges (5%%): Rs. %2$.2f\nGrand Total: Rs. %3$.2f</string>
+    <string name="welcome_message">Welcome to CampusBites!</string>
+    <style name="Base.Theme.CampusBites" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.CampusBites" parent="Base.Theme.CampusBites"/>
+</resources>
